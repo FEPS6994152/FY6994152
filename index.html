@@ -121,20 +121,82 @@ room for further improvement.
     </p>
          <h3>Introduction</h3>
         <pre class="ex1" id="Introduction">
-Active Learning (Angluin, 1988, Cohn et al., 1994) is a paradigm where a concept is learnt by an
-intelligent machine through the interaction of an oracle with the machine system, over a sequence of
-learning epochs. A distinctive component in an active system is the querying strategy, used to sample
-candidate training instances from a pool and evaluate them for informativeness, i.e., their potential
-to improve the classification model. Various strategies have been proposed including; Query by
-Committee (Seung et al., 1992), Monte Carlo estimation (Roy and McCallum, 2001), uncertainty
-sampling (Lewis and Gale, 1994) and version space reduction (margin sampling) (Tong and Koller,
-2001). Irrespective of how the most informative pattern instances are chosen at each epoch they are
-presented for labeling, to a machine (database) or human oracle that has knowledge of the class
-labels. After adding the newly labeled instances to the current training set, a revised model is
-subsequently induced. A goal of this process is to achieve an efficient, incremental advancement of
-learning at each epoch. The process is continued until some stopping criterion has been met, such as
-reaching a stage where information from the selected instances is contrary to the model, causing the
-classifier confidence to drop, as in Vlachos (2008).
+Millions of earthquakes occur every year globally (The Conversation) with
+tens of billions of US dollars lost in economic damage. Imagine relaxing at
+home then suddenly the ground beneath you begins to shake, it’s a scary
+thought, isn’t it? Unfortunately, this is a reality for many people, and the
+consequences extend far beyond just shaking.
+
+Earthquakes are measured using special instruments called seismometers
+(also known as seismographs), that record the vibrations and seismic waves
+travelling through the Earth’s crust. Their magnitude is measured using the
+Moment Magnitude Scale (Mw). Earthquakes with magnitudes below 2.0 are
+classed as micro earthquakes which are usually not felt, whereas those above
+magnitude 8.0 are classed as extremely large earthquakes, capable of causing
+widespread destruction. These larger, more powerful earthquakes commonly
+occur in countries such as Indonesia, Japan and Chile which are all located
+along active tectonic plate boundaries. Placing them among the most
+seismically active nations in the world. These countries are situated within
+the Pacific Ring of Fire, which is large horseshoe-shaped region stretching
+around the edges of the Pacific Ocean and is responsible for generating
+approximately 90% of the world’s earthquakes (National Geographic),
+including some of the largest recorded seismic events in history like The
+Great Chilean Earthquake in Valdivia, Chile (May 22, 1960) with a whopping
+magnitude of 9.5, that killed approximately 1,655 people and left over 2 
+million homeless (USGS), also triggering a massive trans-Pacific tsunami. 
+
+A plethora of problems can arise from earthquakes, one of them being soil
+liquefaction. Soil liquefaction is a phenomenon that transpires when loose,
+water-saturated soil loses its stiffness and strength due to seismic shaking, 
+causing it to behave more like a liquid. This is extremely dangerous because
+it can cause structures to sink, tilt or even completely collapse due to loss of
+foundation support.Roads can crack and deform as the ground loses stability,
+bridges can become unstable due to foundation movement and underground
+pipelines can rupture due to ground displacement. 
+However, Earthquake magnitude is not the only factor influencing soil
+liquefaction. Other contributing factors include soil type and density,
+groundwater levels, duration of shaking and distance from the earthquake’s
+epicenter (see figure 1). Soil liquefaction typically occurs in loose,
+cohesionless, coarse-grained soils, as shown in the New Zealand case study
+on soil composition of liquefied ground (see figure 2), which are commonly
+found in low-lying areas with a high water table, such as river deltas,
+floodplains, coastlines and reclaimed land.
+
+Soil liquefaction gives rise to significant economic and environmental
+consequences especially in more densely populated areas, as there are more
+people, buildings and structures exposed to its effect. But the damage extends
+beyond just buildings and structures, also affecting businesses and
+communities. 
+Economically, when buildings become structurally unstable, expensive
+repairs are required, sometimes even complete reconstruction. This places a
+substantial financial burden on homeowners, who may even be forced to
+evacuate and temporarily relocate, further adding to their additional expenses.
+Damaged roads and disrupted transport networks can force businesses to shut
+down, resulting in loss of revenue, reduced productivity and even potential
+job losses.
+Environmentally, soil liquefaction has the ability to permanently alter the
+landscape, rendering some land no longer suitable for agriculture or even
+future constructions. Ruptured water and sewage pipelines can allow
+wastewater and other pollutants to enter the soil and groundwater, potentially
+contaminating water quality. Sediment movement also affects nearby rivers,
+as increased sediment levels in waterways has a negative impact on aquatic
+life.
+
+Despite the vast array of issues, there are still several ways in which
+engineers can mitigate the damage done by this natural disaster through
+ground improvement, specialized foundation design and drainage systems.
+Penetrating the ground using vibrating probes (vibro-compaction) or
+installing compacted stone columns densifies loose sand, increases cyclic
+resistance and provides much greater reinforcements and drainage paths.
+Earthquake drains (also known as EQ-Drains) formed by installing perforated
+vertical plastic drains accelerates the dissipation of excess pore water
+pressure generated during an earthquake, preventing water from trapping and
+fluidizing the sand. Another very reliable prevention strategy is building deep
+foundations which are made by driving deep concrete or steel piles all the
+way through the liquefiable soil layer till it reaches the non-liquefiable
+bedrock or dense bearing strata to ensure the structure’s laid is supported
+safely.
+
             </pre>
     </p>
  <h3>Analysis and discussion</h3>
