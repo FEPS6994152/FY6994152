@@ -120,7 +120,7 @@ room for further improvement.
 </pre>
     </p>
          <h3>Introduction</h3>
-        <pre class="ex1" id="Introduction">
+        <pre class="ex1" id="IntroductionText">
 Millions of earthquakes occur every year globally (The Conversation) with
 tens of billions of US dollars lost in economic damage. Imagine relaxing at
 home then suddenly the ground beneath you begins to shake, it’s a scary
@@ -199,8 +199,8 @@ safely.
 
             </pre>
     </p>
- <h3>Analysis and discussion</h3>
-         <p id="Analysis">
+ <h3 id="Analysis and discussion">Analysis and discussion</h3>
+         <p id="AnalysisText">
 Relationship between Earthquake Magnitude and the Maximum Distance of Soil Liquefaction(2023).
          </p>
 <div style="display: flex; gap: 30px; align-items: center; justify-content: flex-start;">
@@ -357,8 +357,8 @@ Relationship between Earthquake Magnitude and the Maximum Distance of Soil Lique
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction");
-    const AnalysisCount = displayWordCount("Analysis");
+    const IntroductionCount = displayWordCount("IntroductionText");
+    const AnalysisCount = displayWordCount("AnalysisText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
