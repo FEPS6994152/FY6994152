@@ -16,6 +16,8 @@
                              ]);
                         var pieOptions = {
                              title:'Soil composition of liquefaction-susceptible ground'
+                             backgroundColor: 'transparent',
+                             chartArea: { top: 45, bottom: 5, left: 20, width: '90%', height: '82%' }
                         };
                         var pieChart = new google.visualization.PieChart(document.getElementById('pie_chart_div'));
                         pieChart.draw(pieData, pieOptions);
