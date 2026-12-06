@@ -14,14 +14,12 @@
                              ['Sand',27.5],
                              ['Fines (mainly silt)',12.5],
                              ]);
-                     
                         var pieOptions = {
                              title:'Soil composition of liquefaction-susceptible ground'
                         };
                         var pieChart = new google.visualization.PieChart(document.getElementById('pie_chart_div'));
                         pieChart.draw(pieData, pieOptions);
-                   
-                   
+                            
           var scatterData = new google.visualization.DataTable();
           scatterData.addColumn('number','Magnitude');
           scatterData.addColumn('number','Liquefaction distance');
@@ -254,6 +252,7 @@ safely.
     </div>
 <div style="width: 500px;">
         <div id="scatter_chart_div" style="width: 100%; height: 350px;"></div>
+</div>
 </div>
      <div style="margin-top: 40px;">
   <div id="pie_chart_div" style="width: 700px; height: 350px;"></div>
