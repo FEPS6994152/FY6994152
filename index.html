@@ -9,15 +9,13 @@
               google.charts.setOnLoadCallback(drawChart);
                    function drawChart(){
                         var pieData = google.visualization.arrayToDataTable([
-                             ['Task','Hours per Day'],
-                             ['Work',8],
-                             ['Sleep',8],
-                             ['Eat',2],
-                             ['Study',4],
-                             ['Exercise',2]
+                             ['Soil Compostion','Percentage'],
+                             ['Gravel',60],
+                             ['Sand',27.5],
+                             ['Fines (mainly silt)',12.5],
                              ]);
                         var pieOptions = {
-                             title:'My Daily Activities'
+                             title:'Soil composition of liquefaction-susceptible ground'
                         };
                         var pieChart = new google.visualization.PieChart(document.getElementById('pie_chart_div'));
                         pieChart.draw(pieData, pieOptions);
@@ -163,9 +161,9 @@ foundation support.Roads can crack and deform as the ground loses stability,
 bridges can become unstable due to foundation movement and underground
 pipelines can rupture due to ground displacement. 
 However, Earthquake magnitude is not the only factor influencing soil
-liquefaction. Other contributing factors include soil type and density,
+liquefaction (see Figure 1). Other contributing factors include soil type and density,
 groundwater levels, duration of shaking and distance from the earthquake’s
-epicenter (see Figure 1). Soil liquefaction typically occurs in loose,
+epicenter. Soil liquefaction typically occurs in loose,
 cohesionless, coarse-grained soils, as shown in the New Zealand case study
 on soil composition of liquefied ground (see figure 2), which are commonly
 found in low-lying areas with a high water table, such as river deltas,
