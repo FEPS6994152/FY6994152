@@ -23,20 +23,17 @@
                         pieChart.draw(pieData, pieOptions);
                    
           var scatterData = new google.visualization.DataTable();
-          scatterData.addColumn('number','Age');
-          scatterData.addColumn('number','Salary');
+          scatterData.addColumn('number','Magnitude');
+          scatterData.addColumn('number','Liquefaction distance');
           scatterData.addRows([
-               [25, 40000],
-               [30, 50000],
-               [35, 60000],
-               [40, 75000],
-               [45,80000],
-               [50, 90000]
+               [7.1, 55],
+               [6.2, 34],
+               [9.0, 440],
                ]);
           var scatterOptions = {
-               title: 'Age vs. Salary',
-               hAxis: { title:'Age' },
-               vAxis: { title: 'Salary' }
+               title: 'Earthquake Magnitude vs. Maximum Distance of Soil Liquefaction',
+               hAxis: { title:'Magnitude (Mw)' },
+               vAxis: { title: 'Liquefaction distance (km)' }
           };
          var scatterChart = new google.visualization.ScatterChart(document.getElementById('scatter_chart_div'));
           scatterChart.draw(scatterData, scatterOptions);
