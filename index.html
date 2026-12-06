@@ -25,13 +25,25 @@
           var scatterData = new google.visualization.DataTable();
           scatterData.addColumn('number','Magnitude');
           scatterData.addColumn('number','Liquefaction distance');
+          scatterData.addColumn({ type: 'string', role: 'tooltip' });
           scatterData.addRows([
-               [7.1, 55],
-               [6.2, 34],
-               [9.0, 440],
+               [7.1, 55, 'Dartfield, New Zealand (2010)'],
+               [6.2, 34, 'Christchurch, New Zealand (2011)'],
+               [9.0, 440, 'Tōhoku, Japan (2011)'],
+               [7.9, 240, 'Wenchuan, China (2008)'],
+               [8.3, 310, 'Illapel, Chile (2015)']
                ]);
           var scatterOptions = {
                title: 'Earthquake Magnitude vs. Maximum Distance of Soil Liquefaction',
+               legend: { position: 'none' },
+               titleTextStyle: {
+               fontSize: 14,
+               bold: true
+               },
+               chartArea: {
+               top: 45,
+               height: '70%'
+               },
                hAxis: { title:'Magnitude (Mw)' },
                vAxis: { title: 'Liquefaction distance (km)' }
           };
@@ -153,7 +165,7 @@ pipelines can rupture due to ground displacement.
 However, Earthquake magnitude is not the only factor influencing soil
 liquefaction. Other contributing factors include soil type and density,
 groundwater levels, duration of shaking and distance from the earthquake’s
-epicenter (see figure 1). Soil liquefaction typically occurs in loose,
+epicenter (see Figure 1). Soil liquefaction typically occurs in loose,
 cohesionless, coarse-grained soils, as shown in the New Zealand case study
 on soil composition of liquefied ground (see figure 2), which are commonly
 found in low-lying areas with a high water table, such as river deltas,
