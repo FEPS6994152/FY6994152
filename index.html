@@ -14,11 +14,15 @@
                              ['Sand',27.5],
                              ['Fines (mainly silt)',12.5],
                              ]);
+                        var formatter = new google.visualization.NumberFormat({ suffix: '%' });
+                        formatter.format(pieData, 1);
+                        
                         var pieOptions = {
                              title:'Soil composition of liquefaction-susceptible ground'
                         };
                         var pieChart = new google.visualization.PieChart(document.getElementById('pie_chart_div'));
                         pieChart.draw(pieData, pieOptions);
+                   }
                    
           var scatterData = new google.visualization.DataTable();
           scatterData.addColumn('number','Magnitude');
