@@ -135,8 +135,8 @@ room for further improvement.
 </pre>
 
 <h3 id="Introduction">Introduction</h3>
-<p class="ex1" id="IntroductionText">
-     <pre>
+<pre class="ex1" id="IntroductionText1">
+    
 Millions of earthquakes occur every year globally (<a href="#miller-husker-2026">Miller and Husker, 2026</a>) with
 tens of billions of US dollars lost in economic damage. Imagine relaxing at
 home then suddenly the ground beneath you begins to shake, it’s a scary
@@ -163,8 +163,8 @@ million homeless (<a href="#earthquake-hazards-program-2025">Earthquake Hazards 
         </pre>
    
 <h3 id="Causes and Mechanics of Soil Liquefaction">Causes and Mechanics of Soil Liquefaction</h3>
-<p class="ex1" id="IntroductionText">  
-     <pre>
+<pre class="ex1" id="IntroductionText2">  
+     
 A plethora of problems can arise from earthquakes, one of them being soil
 liquefaction. Soil liquefaction is a phenomenon that transpires when loose,
 water-saturated soil loses its stiffness and strength due to seismic shaking, 
@@ -183,9 +183,9 @@ found in low-lying areas with a high water table, such as river deltas,
 floodplains, coastlines and reclaimed land.
         </pre>
   
-<h3 id="Economic and Environmental Impacts">Economic and Environmental Impacts</h3>
-<p class="ex1" id="IntroductionText">
-     <pre>
+ <h3 id="Economic and Environmental Impacts">Economic and Environmental Impacts</h3>
+<pre class="ex1" id="IntroductionText3">
+    
 Soil liquefaction gives rise to significant economic and environmental
 consequences especially in more densely populated areas, as there are more
 people, buildings and structures exposed to its effect. But the damage extends
@@ -208,8 +208,8 @@ life.
         </pre>
 
 <h3 id="Engineering Mitigation Strategies">Engineering Mitigation Strategies</h3>
-<p class="ex1" id="IntroductionText">
-     <pre>
+<pre class="ex1" id="IntroductionText4">
+    
 Despite the vast array of issues, there are still several ways in which
 engineers can mitigate the damage done by this natural disaster through
 ground improvement, specialized foundation design and drainage systems.
@@ -227,6 +227,7 @@ safely.
             </pre>
    
  <h3 id="Analysis and discussion">Analysis and discussion</h3>
+ 
 <div style="display: flex; gap: 30px; align-items: center; justify-content: flex-start;">
          <div style="width: 450px;">
         <table style="width: 100%;">
@@ -262,8 +263,9 @@ safely.
                   <td>310</td>
              </tr>
                 </table>
-<p><pre>Table 1: Data on Earthquake Magnitude 
-          and Maximum Distance of Soil Liquefaction </pre></p>
+                
+                <pre id="AnalysisText">>Table 1: Data on Earthquake Magnitude 
+          and Maximum Distance of Soil Liquefaction </pre>
      </div>
      <div style="width: 500px;">
       <div id="scatter_chart_div" style="width: 100%; height: 300px;"></div>
@@ -370,10 +372,13 @@ safely.
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("IntroductionText");
+    const IntroductionCount1 = displayWordCount("IntroductionText1");
+    const IntroductionCount2 = displayWordCount("IntroductionText2");
+    const IntroductionCount3 = displayWordCount("IntroductionText3");
+    const IntroductionCount4 = displayWordCount("IntroductionText4");
     const AnalysisCount = displayWordCount("AnalysisText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount1 + IntroductionCount2 + IntroductionCount3 +  IntroductionCount4 + AnalysisCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
